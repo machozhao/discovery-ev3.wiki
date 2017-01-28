@@ -3,4 +3,6 @@ Now that we have two Linux machines (EV3 and your computer) on the same network,
 
 # References
 * [EV3Dev](http://www.ev3dev.org) 
+* [Sensor supporting list](http://www.mindsensors.com/content/61-lego-mindstorms-nxt-and-ev3-compatibility)
+
 
